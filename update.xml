@@ -4,10 +4,10 @@
     <version>1.0.0.1</version>
  
     <!--在url标签之间提供最新版本安装程序文件或zip文件的url。自动更新。NET下载这里提供的文件，并在用户按下Update按钮时安装它。-->
-    <url>ftp://localhost:21/PaTestGui.zip</url>
+    <url>https://gitee.com/rlmyfs/PaTestGui/raw/master/PaTestGui.zip</url>
 
     <!--在changelog标记之间提供应用程序更改日志的URL。如果你不提供变更日志的URL，那么更新对话框将不会显示变更日志。-->
-    <changelog>ftp://localhost:21/changelog.txt</changelog>
+    <changelog>https://gitee.com/rlmyfs/PaTestGui/raw/master/changelog.txt</changelog>
 
     <!--如果你不想让用户跳过这个版本，可以将其设置为true。这将忽略"稍后提醒"和"跳过"选项，并在更新对话框中隐藏"稍后提醒"和"跳过"按钮。-->
     <!--mandatory mode="2">true</mandatory -->
