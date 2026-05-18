@@ -1,4 +1,4 @@
-﻿<?xml version='1.0' encoding="UTF-8"?>
+<?xml version='1.0' encoding="UTF-8"?>
 <item>
     <!--在版本标记之间提供应用程序的最新版本。版本必须为X.X.X.X格式。-->
     <version>1.0.0.1</version>
@@ -7,7 +7,7 @@
     <url>https://gitee.com/rlmyfs/PaTestGui/raw/master/PaTestGui.zip</url>
 
     <!--在changelog标记之间提供应用程序更改日志的URL。如果你不提供变更日志的URL，那么更新对话框将不会显示变更日志。-->
-    <changelog>https://gitee.com/rlmyfs/PaTestGui/raw/master/changelog.txt</changelog>
+    <changelog>https://www.jianguoyun.com/p/DWNL77EQuMKgDhjjzqkGIAA</changelog>
 
     <!--如果你不想让用户跳过这个版本，可以将其设置为true。这将忽略"稍后提醒"和"跳过"选项，并在更新对话框中隐藏"稍后提醒"和"跳过"按钮。-->
     <!--mandatory mode="2">true</mandatory -->
